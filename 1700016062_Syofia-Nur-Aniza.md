@@ -1,3 +1,8 @@
+## **DATA JUMLAH OBJEK WISATA DI PROVINSI BENGKULU**
+
+
+Objek wisata adalah segala sesuatu yang ada di daerah tujuan wisata yang merupakan daya tarik agar orang-orang ingin datang berkunjung ke tempat tersebut. 
+
 Berikut ini adalah langkah-langkah untuk mempresentasikan **Data Jumlah Objek Wisata di Provinsi Bengkulu**
 
 1. Buatlah data perencanaan terlebih dahulu
